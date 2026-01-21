@@ -1,0 +1,99 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+}
+
+/* ===== Navbar ===== */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 60px;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #1f2937;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #6b7280;
+    font-size: 15px;
+}
+
+.nav-links a:hover {
+    color: #0ea5e9;
+}
+
+.username {
+    background-color: #e0f2fe;
+    color: #0284c7;
+    padding: 8px 16px;
+    border-radius: 10px;
+    font-size: 14px;
+}
+
+/* ===== Hero Section ===== */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 60px;
+    margin-left: 100px;
+}
+
+.hero-text {
+    max-width: 50%;
+}
+
+.hero-text h1 {
+    font-size: 42px;
+    color: #374151;
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+.hero-text h1 span {
+    color: #0ea5e9;
+}
+
+.hero-text p {
+    font-size: 16px;
+    color: #6b7280;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.hero-text button {
+    background-color: #0ea5e9;
+    color: #ffffff;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 12px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.hero-text button:hover {
+    background-color: #0284c7;
+}
+
+/* ===== Hero Image ===== */
+.hero-image img {
+    width: 380px;
+    margin-right: 100px;
+}
